@@ -97,7 +97,3 @@ Execute Snowpark scripts in order:
 2. `transform_silver_layer.py`
 3. `curated_gold_layer.py`
 
-
-## Author
-
-Tashi Sharma
