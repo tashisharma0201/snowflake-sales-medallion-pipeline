@@ -58,8 +58,6 @@ Analytics-ready tables created:
 * Snowflake
 * Snowpark Python
 * SQL
-* Data Cleaning & Transformation
-* Medallion Architecture
 
 
 ## Project Structure
@@ -68,12 +66,12 @@ Analytics-ready tables created:
 snowflake-sales-pipeline
 │
 ├── scripts/
-│   ├── load_raw_layer.py
-│   ├── transform_silver_layer.py
-│   └── curated_gold_layer.py
+│   ├── Raw layer code.py
+│   ├── Transformed layer code.py
+│   └── Curated layer code.py
 │
 ├── sql/
-│   └── setup_objects.sql
+│   └── Setup db.sql
 │
 ├── screenshots/
 │
@@ -88,12 +86,4 @@ snowflake-sales-pipeline
 * Feature engineering on product attributes
 * Analytical aggregations for reporting
 
-
-## How to Run
-
-Execute Snowpark scripts in order:
-
-1. `load_raw_layer.py`
-2. `transform_silver_layer.py`
-3. `curated_gold_layer.py`
 
